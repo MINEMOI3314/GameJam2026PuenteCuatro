@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://8wgxyhshexh2"]
 
 [ext_resource type="Script" uid="uid://c0ri8o568twqo" path="res://Scripts/gameScript.gd" id="1_0bm41"]
-[ext_resource type="Texture2D" uid="uid://dk5o1aka2b4wj" path="res://Assets/Fondo (con texto).png" id="2_0x7ri"]
+[ext_resource type="Texture2D" uid="uid://7wu8mtia7el1" path="res://Assets/Fondo (con texto).png" id="2_0x7ri"]
 [ext_resource type="PackedScene" uid="uid://c2oj0klshpd8c" path="res://Escenas/barco.tscn" id="2_3418m"]
 [ext_resource type="Script" uid="uid://mg3u52eky8dm" path="res://Scripts/barco.gd" id="3_5g6uq"]
+[ext_resource type="Texture2D" uid="uid://d0627g4x1ptsv" path="res://Assets/$ Txt.png" id="3_cteqh"]
+[ext_resource type="Texture2D" uid="uid://cwx526ma3mu03" path="res://Assets/Salud Txt.png" id="4_7x6ct"]
+[ext_resource type="Texture2D" uid="uid://c31ssupvbpuip" path="res://Assets/Tiempo Txt.png" id="5_fukgq"]
 [ext_resource type="PackedScene" uid="uid://br2w331cbdnlg" path="res://Escenas/turtule.tscn" id="5_l8xc3"]
 [ext_resource type="PackedScene" uid="uid://de2vgxy2w7ipg" path="res://Escenas/fish.tscn" id="5_o5eqp"]
 [ext_resource type="PackedScene" uid="uid://cf72i5hswwhoc" path="res://Escenas/trash.tscn" id="6_ijxpu"]
@@ -13,6 +16,10 @@
 [ext_resource type="Texture2D" uid="uid://bx7p3gode6oyl" path="res://Assets/Gancho con Mojarra Adulta.png" id="10_m2vww"]
 [ext_resource type="Texture2D" uid="uid://bbim74m30v8ay" path="res://Assets/Gancho con Lata.png" id="11_5fqxb"]
 [ext_resource type="Texture2D" uid="uid://fx5urhk7oguy" path="res://Assets/Gancho con Mojarra Cría.png" id="12_5fqxb"]
+[ext_resource type="PackedScene" uid="uid://c63fg2xcr3wa5" path="res://Escenas/backround_gameplay.tscn" id="14_aaebe"]
+[ext_resource type="AudioStream" uid="uid://hl04ilc2550n" path="res://Assets/Sounds/BabyOrTurtleCatchSound.wav" id="18_n27f1"]
+[ext_resource type="AudioStream" uid="uid://d3jenc3nl75mq" path="res://Assets/Sounds/FishCatchSound.wav" id="19_2q1mp"]
+[ext_resource type="AudioStream" uid="uid://ci5skkk00gdfm" path="res://Assets/Sounds/TrashCatchSound.wav" id="20_71im8"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oaqsx"]
 radius = 139.53491
@@ -34,8 +41,23 @@ process_mode = 1
 script = ExtResource("1_0bm41")
 
 [node name="Fondo(conTexto)" type="Sprite2D" parent="." unique_id=156696072]
-position = Vector2(959, 537)
+position = Vector2(959, 535)
 texture = ExtResource("2_0x7ri")
+
+[node name="$Txt" type="Sprite2D" parent="Fondo(conTexto)" unique_id=1912255923]
+position = Vector2(-853.99994, -468)
+scale = Vector2(0.6111111, 0.6455696)
+texture = ExtResource("3_cteqh")
+
+[node name="SaludTxt" type="Sprite2D" parent="Fondo(conTexto)" unique_id=1138909077]
+position = Vector2(-234, -485)
+scale = Vector2(0.5802292, 0.5422535)
+texture = ExtResource("4_7x6ct")
+
+[node name="TiempoTxt" type="Sprite2D" parent="Fondo(conTexto)" unique_id=1326024521]
+position = Vector2(586.99994, -457.00003)
+scale = Vector2(0.4501526, 0.42905405)
+texture = ExtResource("5_fukgq")
 
 [node name="fish1" parent="." unique_id=900038612 instance=ExtResource("5_o5eqp")]
 position = Vector2(2031, 742)
@@ -122,14 +144,14 @@ offset_left = 136.0
 offset_top = 32.0
 offset_right = 434.0
 offset_bottom = 93.0
-text = " 0/250"
+text = " 0/200"
 label_settings = SubResource("LabelSettings_0eft3")
 
 [node name="salud" type="Label" parent="." unique_id=575829968]
-offset_left = 983.0
-offset_top = 12.0
-offset_right = 1078.0
-offset_bottom = 81.0
+offset_left = 844.0
+offset_top = 13.0
+offset_right = 939.0
+offset_bottom = 82.0
 text = "200"
 label_settings = SubResource("LabelSettings_cjdqc")
 
@@ -141,7 +163,16 @@ offset_bottom = 96.0
 text = "120"
 label_settings = SubResource("LabelSettings_oaqsx")
 
-[node name="Node" type="Node" parent="." unique_id=1050752197]
+[node name="BackroundGameplay" parent="." unique_id=856812309 instance=ExtResource("14_aaebe")]
+
+[node name="BadCatchSound" type="AudioStreamPlayer" parent="." unique_id=114921128]
+stream = ExtResource("18_n27f1")
+
+[node name="FishCatchSound" type="AudioStreamPlayer" parent="." unique_id=1303856210]
+stream = ExtResource("19_2q1mp")
+
+[node name="TrashCatchSound" type="AudioStreamPlayer" parent="." unique_id=371614423]
+stream = ExtResource("20_71im8")
 
 [connection signal="BabyCatch" from="." to="Barco" method="_on_game_baby_catch"]
 [connection signal="fishCatch" from="." to="Barco" method="_on_game_fish_catch"]

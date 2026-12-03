@@ -63,8 +63,9 @@ func _on_game_fish_catch() -> void:
 	$"Caña/Hook/HookSprite".visible =false
 	$"Caña/Hook/FishCatch".visible = true
 	$"Caña/Hook/CollisionShape2D".set_deferred("disabled", true)
-	$"../dinero".text = "Dinero: "+(str(GlobalScript.money))+"/250"
+	$"../dinero".text = "Dinero: "+(str(GlobalScript.money))+"/200"
 	$"../salud".text = str(GlobalScript.health)
+	$"../FishCatchSound".play()
 	IsGettingDown = false
 
 
@@ -75,6 +76,7 @@ func _on_game_trash_catch() -> void:
 	$"Caña/Hook/trashSprite".visible = true
 	$"Caña/Hook/CollisionShape2D".set_deferred("disabled", true)
 	$"../salud".text = str(GlobalScript.health)
+	$"../TrashCatchSound".play()
 	IsGettingDown = false
 
 
@@ -85,6 +87,7 @@ func _on_game_baby_catch() -> void:
 	$"Caña/Hook/babyCatch".visible = true
 	$"Caña/Hook/CollisionShape2D".set_deferred("disabled", true)
 	$"../salud".text = str(GlobalScript.health)
+	$"../BadCatchSound".play()
 	IsGettingDown = false
 
 
@@ -95,4 +98,5 @@ func _on_game_turtle_catch() -> void:
 	$"Caña/Hook/turtleCatch".visible = true
 	$"Caña/Hook/CollisionShape2D".set_deferred("disabled", true)
 	$"../salud".text = str(GlobalScript.health)
+	$"../BadCatchSound".play()
 	IsGettingDown = false

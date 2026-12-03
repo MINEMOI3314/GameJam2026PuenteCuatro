@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://cxpte66mgx0yd"]
 
 [ext_resource type="Script" uid="uid://b3hkiifqiqgv0" path="res://Scripts/game_over.gd" id="1_mkivq"]
+[ext_resource type="PackedScene" uid="uid://onck76j0mgbp" path="res://Escenas/game_over_music.tscn" id="2_37yi2"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
 font_size = 254
+font_color = Color(0.5870605, 0, 0.13209236, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_0eft3"]
 font_size = 95
@@ -41,3 +43,5 @@ offset_bottom = 984.0
 text = "preciona cualquier tecla para reintentar"
 label_settings = SubResource("LabelSettings_oaqsx")
 horizontal_alignment = 1
+
+[node name="GameOverMusic" parent="." unique_id=2113354915 instance=ExtResource("2_37yi2")]

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://onck76j0mgbp"]
+
+[ext_resource type="AudioStream" uid="uid://be070enstw067" path="res://Assets/Sounds/MarioGameOver.mp3" id="1_3eibm"]
+
+[node name="GameOverMusic" type="AudioStreamPlayer" unique_id=2113354915]
+stream = ExtResource("1_3eibm")
+autoplay = true

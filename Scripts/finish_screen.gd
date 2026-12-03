@@ -22,12 +22,14 @@ func _ready() -> void:
 	$tortugas.text = str(GlobalScript.turtleCatch)
 	$crias.text = str(GlobalScript.babyCatch)
 	$total.text = str(totalM)
-	
-	if totalM >= 250:
+	$Basura.text = str(GlobalScript.trashCatched)
+	if totalM >= 200:
 		$winOrLose.text = "WIN"
+		$WinsSound.playing = true
 	else:
 		$winOrLose.text = "LOSE"
+		$LosesSound.playing = true
 
 func _process(delta: float) -> void:
-	if Input.is_anything_pressed():
+	if Input.is_action_just_pressed("ui_accept"):
 		get_tree().change_scene_to_file("res://Escenas/game.tscn")

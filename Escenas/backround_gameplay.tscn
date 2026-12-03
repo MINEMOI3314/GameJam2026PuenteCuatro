@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c63fg2xcr3wa5"]
+
+[ext_resource type="AudioStream" uid="uid://coeyuibhjgktq" path="res://Assets/Sounds/Gamplay_Music.mp3" id="1_4qnfk"]
+
+[node name="BackroundGameplay" type="AudioStreamPlayer" unique_id=856812309]
+stream = ExtResource("1_4qnfk")
+autoplay = true

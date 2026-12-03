@@ -1,71 +1,86 @@
 [gd_scene format=3 uid="uid://bt37whbpssitv"]
 
 [ext_resource type="Script" uid="uid://b4jedxt0561b2" path="res://Scripts/finish_screen.gd" id="1_dxgfs"]
+[ext_resource type="Texture2D" uid="uid://b35t67h0nr6mj" path="res://Assets/R E S U L T A D O.png" id="2_tdllr"]
+[ext_resource type="AudioStream" uid="uid://62pxd6asqwcw" path="res://Assets/Sounds/ZeldaItemGet.wav" id="3_ei5wu"]
+[ext_resource type="AudioStream" uid="uid://cnd0c5xjcesap" path="res://Assets/Sounds/LinkDies.wav" id="4_cnay3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
-font_size = 40
+font_size = 58
+font_color = Color(0, 0, 0, 1)
 
 [node name="finishScreen" type="Node2D" unique_id=1107509082]
 script = ExtResource("1_dxgfs")
 
+[node name="RESULTADO" type="Sprite2D" parent="." unique_id=615132974]
+position = Vector2(962, 537)
+texture = ExtResource("2_tdllr")
+
 [node name="Multa" type="Label" parent="." unique_id=1687788108]
-offset_left = 661.0
-offset_top = 184.0
-offset_right = 1168.0
-offset_bottom = 255.0
+offset_left = 1373.0
+offset_top = 271.0
+offset_right = 1880.0
+offset_bottom = 344.0
 text = "multa"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
 [node name="peces" type="Label" parent="." unique_id=2138069156]
-offset_left = 661.0
-offset_top = 269.0
-offset_right = 1168.0
-offset_bottom = 340.0
+offset_left = 1377.0
+offset_top = 407.0
+offset_right = 1884.0
+offset_bottom = 480.0
 text = "peces"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
 [node name="tortugas" type="Label" parent="." unique_id=1847195507]
-offset_left = 661.0
-offset_top = 371.0
-offset_right = 1168.0
-offset_bottom = 442.0
+offset_left = 1377.0
+offset_top = 537.0
+offset_right = 1884.0
+offset_bottom = 610.0
 text = "tortugas"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
 [node name="crias" type="Label" parent="." unique_id=2063093201]
-offset_left = 661.0
-offset_top = 478.0
-offset_right = 1168.0
-offset_bottom = 549.0
+offset_left = 1379.0
+offset_top = 665.0
+offset_right = 1886.0
+offset_bottom = 738.0
 text = "crias"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
 [node name="total" type="Label" parent="." unique_id=1370510562]
-offset_left = 661.0
-offset_top = 594.0
-offset_right = 1168.0
-offset_bottom = 665.0
+offset_left = 1400.0
+offset_top = 892.0
+offset_right = 1907.0
+offset_bottom = 971.0
 text = "total"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
 [node name="winOrLose" type="Label" parent="." unique_id=2031464772]
-offset_left = 661.0
-offset_top = 684.0
-offset_right = 1168.0
-offset_bottom = 755.0
+offset_left = 644.0
+offset_top = 896.0
+offset_right = 1151.0
+offset_bottom = 967.0
 text = "win"
 label_settings = SubResource("LabelSettings_cjdqc")
 horizontal_alignment = 1
 
-[node name="label" type="Label" parent="." unique_id=456122612]
-offset_left = 560.0
-offset_top = 855.0
-offset_right = 1343.0
-offset_bottom = 926.0
-text = "preciona cualquier boton para volverlo a intentar"
+[node name="Basura" type="Label" parent="." unique_id=502270829]
+offset_left = 1384.0
+offset_top = 791.0
+offset_right = 1891.0
+offset_bottom = 870.0
+text = "basura"
 label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="WinsSound" type="AudioStreamPlayer" parent="." unique_id=1962118352]
+stream = ExtResource("3_ei5wu")
+
+[node name="LosesSound" type="AudioStreamPlayer" parent="." unique_id=1745182251]
+stream = ExtResource("4_cnay3")
