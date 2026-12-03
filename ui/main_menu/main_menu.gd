@@ -14,7 +14,7 @@ extends Control
 
 func _ready() -> void:
 	btn_jugar.pressed.connect(_on_jugar)
-	btn_ajustes.pressed.connect(_on_ajustes)
+	#btn_ajustes.pressed.connect(_on_ajustes)
 	btn_creditos.pressed.connect(_on_creditos)
 	btn_salir.pressed.connect(_on_salir)
 
