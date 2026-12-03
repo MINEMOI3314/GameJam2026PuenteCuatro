@@ -129,4 +129,4 @@ func _on_barco_catching_anim_end() -> void:
 
 
 func _on_timer_timeout() -> void:
-	print("done")
+	get_tree().change_scene_to_file("res://Escenas/finish_screen.tscn")

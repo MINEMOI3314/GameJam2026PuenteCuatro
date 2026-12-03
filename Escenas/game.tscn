@@ -105,7 +105,7 @@ texture = ExtResource("12_5fqxb")
 shape = SubResource("CircleShape2D_oaqsx")
 
 [node name="Timer" type="Timer" parent="." unique_id=1249340671]
-wait_time = 121.0
+wait_time = 120.0
 one_shot = true
 autostart = true
 

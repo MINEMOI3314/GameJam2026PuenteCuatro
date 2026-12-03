@@ -9,9 +9,63 @@ font_size = 40
 script = ExtResource("1_dxgfs")
 
 [node name="Multa" type="Label" parent="." unique_id=1687788108]
-offset_left = 67.0
-offset_top = 133.0
-offset_right = 670.0
-offset_bottom = 204.0
-text = "multa por salud del mar: "
+offset_left = 661.0
+offset_top = 184.0
+offset_right = 1168.0
+offset_bottom = 255.0
+text = "multa"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="peces" type="Label" parent="." unique_id=2138069156]
+offset_left = 661.0
+offset_top = 269.0
+offset_right = 1168.0
+offset_bottom = 340.0
+text = "peces"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="tortugas" type="Label" parent="." unique_id=1847195507]
+offset_left = 661.0
+offset_top = 371.0
+offset_right = 1168.0
+offset_bottom = 442.0
+text = "tortugas"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="crias" type="Label" parent="." unique_id=2063093201]
+offset_left = 661.0
+offset_top = 478.0
+offset_right = 1168.0
+offset_bottom = 549.0
+text = "crias"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="total" type="Label" parent="." unique_id=1370510562]
+offset_left = 661.0
+offset_top = 594.0
+offset_right = 1168.0
+offset_bottom = 665.0
+text = "total"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="winOrLose" type="Label" parent="." unique_id=2031464772]
+offset_left = 661.0
+offset_top = 684.0
+offset_right = 1168.0
+offset_bottom = 755.0
+text = "win"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="label" type="Label" parent="." unique_id=456122612]
+offset_left = 560.0
+offset_top = 855.0
+offset_right = 1343.0
+offset_bottom = 926.0
+text = "preciona cualquier boton para volverlo a intentar"
 label_settings = SubResource("LabelSettings_cjdqc")

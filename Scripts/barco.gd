@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 		position.x -= delta * 1000.0
 	if Input.is_action_pressed("ui_right") and !IsfishingAttempt and position.x < 1920.0:
 		position.x += delta * 1000.0
-	if Input.is_action_pressed("ui_down") and !IsfishingAttempt:
+	if Input.is_action_pressed("ui_accept") and !IsfishingAttempt:
 		IsfishingAttempt = true
 		IsGettingDown = true
 	if IsfishingAttempt:
