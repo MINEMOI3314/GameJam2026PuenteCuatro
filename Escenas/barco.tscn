@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c2oj0klshpd8c"]
+
+[ext_resource type="Texture2D" uid="uid://c3jxaw253uol0" path="res://Assets/Barco de Pesca.png" id="1_3b04o"]
+
+[node name="Barco" type="Node2D" unique_id=1102608311]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1397452610]
+texture = ExtResource("1_3b04o")

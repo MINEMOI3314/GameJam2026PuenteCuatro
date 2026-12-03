@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://de2vgxy2w7ipg"]
+
+[ext_resource type="Texture2D" uid="uid://btifyc4yxue40" path="res://icon.svg" id="1_rcykg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xhdhp"]
+size = Vector2(180, 70)
+
+[node name="FishArea" type="Area2D" unique_id=1412501596]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1113689174]
+modulate = Color(0.2509804, 0.40784314, 0, 1)
+scale = Vector2(1.17, 0.358)
+texture = ExtResource("1_rcykg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1339866509]
+shape = SubResource("RectangleShape2D_xhdhp")

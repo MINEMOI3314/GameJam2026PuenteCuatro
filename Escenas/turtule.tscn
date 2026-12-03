@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://br2w331cbdnlg"]
+
+[ext_resource type="Texture2D" uid="uid://btifyc4yxue40" path="res://icon.svg" id="1_qjrpf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cjdqc"]
+size = Vector2(98, 96)
+
+[node name="turtule" type="Area2D" unique_id=2031872988]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1662645156]
+modulate = Color(0.04755766, 0.047557645, 0.047557645, 1)
+texture = ExtResource("1_qjrpf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=674575354]
+shape = SubResource("RectangleShape2D_cjdqc")

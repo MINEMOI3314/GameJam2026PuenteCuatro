@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://8wgxyhshexh2"]
+
+[ext_resource type="Script" uid="uid://c0ri8o568twqo" path="res://Scripts/gameScript.gd" id="1_0bm41"]
+[ext_resource type="PackedScene" uid="uid://c2oj0klshpd8c" path="res://Escenas/barco.tscn" id="2_3418m"]
+[ext_resource type="Script" uid="uid://mg3u52eky8dm" path="res://Scripts/barco.gd" id="3_5g6uq"]
+[ext_resource type="Texture2D" uid="uid://btifyc4yxue40" path="res://icon.svg" id="4_5g6uq"]
+[ext_resource type="PackedScene" uid="uid://br2w331cbdnlg" path="res://Escenas/turtule.tscn" id="5_l8xc3"]
+[ext_resource type="PackedScene" uid="uid://de2vgxy2w7ipg" path="res://Escenas/fish.tscn" id="5_o5eqp"]
+[ext_resource type="PackedScene" uid="uid://cf72i5hswwhoc" path="res://Escenas/trash.tscn" id="6_ijxpu"]
+[ext_resource type="PackedScene" uid="uid://b80ahsx32ujqc" path="res://Escenas/Baby.tscn" id="7_dllou"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oaqsx"]
+radius = 116.27905
+
+[sub_resource type="LabelSettings" id="LabelSettings_0eft3"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_oaqsx"]
+font_size = 32
+
+[node name="Game" type="Node2D" unique_id=891018747]
+process_mode = 1
+script = ExtResource("1_0bm41")
+
+[node name="fish1" parent="." unique_id=900038612 instance=ExtResource("5_o5eqp")]
+position = Vector2(2031, 742)
+
+[node name="fish2" parent="." unique_id=1412501596 instance=ExtResource("5_o5eqp")]
+position = Vector2(-128, 505)
+
+[node name="fish3" parent="." unique_id=1679958471 instance=ExtResource("5_o5eqp")]
+position = Vector2(2028, 589)
+
+[node name="fish4" parent="." unique_id=1734071757 instance=ExtResource("5_o5eqp")]
+position = Vector2(-130, 895)
+
+[node name="Trash1" parent="." unique_id=553331998 instance=ExtResource("6_ijxpu")]
+position = Vector2(-423.99994, 817.00006)
+scale = Vector2(0.27, 0.27)
+
+[node name="Trash2" parent="." unique_id=631038968 instance=ExtResource("6_ijxpu")]
+position = Vector2(676, 885)
+scale = Vector2(0.27, 0.27)
+
+[node name="Baby" parent="." unique_id=1459291403 instance=ExtResource("7_dllou")]
+position = Vector2(1596, 1014)
+
+[node name="turtule" parent="." unique_id=2031872988 instance=ExtResource("5_l8xc3")]
+position = Vector2(-122, 775)
+
+[node name="Barco" parent="." unique_id=1102608311 instance=ExtResource("2_3418m")]
+position = Vector2(775, 172)
+scale = Vector2(0.215, 0.215)
+script = ExtResource("3_5g6uq")
+
+[node name="Caña" type="Line2D" parent="Barco" unique_id=1467524612]
+position = Vector2(-283.72095, 102.32556)
+points = PackedVector2Array(-260.4651, -23.255798, -260.465, 925)
+width = 20.965
+default_color = Color(0.23175257, 0.024646563, 0.045139134, 1)
+
+[node name="Hook" type="CharacterBody2D" parent="Barco/Caña" unique_id=1288361683]
+position = Vector2(-260.46506, 920.93024)
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="HookSprite" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1129677335]
+texture = ExtResource("4_5g6uq")
+
+[node name="turtleCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1688678172]
+visible = false
+modulate = Color(0.1584723, 0.15847233, 0.1584723, 1)
+texture = ExtResource("4_5g6uq")
+
+[node name="FishCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=301618258]
+visible = false
+modulate = Color(0.2509804, 0.40784314, 0, 1)
+position = Vector2(0.00012207031, -4.651245)
+scale = Vector2(6.030401, 1.51368)
+texture = ExtResource("4_5g6uq")
+
+[node name="trashSprite" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1890198069]
+visible = false
+modulate = Color(0.93089354, 0, 0.12141121, 1)
+scale = Vector2(3.3183596, 2.3632815)
+texture = ExtResource("4_5g6uq")
+
+[node name="babyCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1724093136]
+visible = false
+modulate = Color(0, 0, 0, 1)
+texture = ExtResource("4_5g6uq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barco/Caña/Hook" unique_id=993662446]
+shape = SubResource("CircleShape2D_oaqsx")
+
+[node name="Timer" type="Timer" parent="." unique_id=1249340671]
+wait_time = 121.0
+one_shot = true
+autostart = true
+
+[node name="dinero" type="Label" parent="." unique_id=830854551]
+offset_right = 298.0
+offset_bottom = 31.0
+text = "Dinero: 0/100"
+label_settings = SubResource("LabelSettings_0eft3")
+
+[node name="salud" type="Label" parent="." unique_id=575829968]
+offset_left = 346.0
+offset_top = 3.0
+offset_right = 586.0
+offset_bottom = 39.0
+text = "200"
+label_settings = SubResource("LabelSettings_cjdqc")
+
+[node name="tiempo" type="Label" parent="." unique_id=517675384]
+offset_left = 529.0
+offset_right = 792.0
+offset_bottom = 93.0
+text = "Tiempo restante:
+"
+label_settings = SubResource("LabelSettings_oaqsx")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1155760969]
+position = Vector2(705, 393)
+
+[connection signal="BabyCatch" from="." to="Barco" method="_on_game_baby_catch"]
+[connection signal="fishCatch" from="." to="Barco" method="_on_game_fish_catch"]
+[connection signal="trashCatch" from="." to="Barco" method="_on_game_trash_catch"]
+[connection signal="turtleCatch" from="." to="Barco" method="_on_game_turtle_catch"]
+[connection signal="body_entered" from="fish1" to="." method="_on_fish_1_body_entered"]
+[connection signal="body_entered" from="fish2" to="." method="_on_fish_2_body_entered"]
+[connection signal="body_entered" from="fish3" to="." method="_on_fish_3_body_entered"]
+[connection signal="body_entered" from="fish4" to="." method="_on_fish_4_body_entered"]
+[connection signal="body_entered" from="Trash1" to="." method="_on_trash_1_body_entered"]
+[connection signal="body_entered" from="Trash2" to="." method="_on_trash_2_body_entered"]
+[connection signal="body_entered" from="Baby" to="." method="_on_baby_body_entered"]
+[connection signal="body_entered" from="turtule" to="." method="_on_turtule_body_entered"]
+[connection signal="catchingAnimEnd" from="Barco" to="." method="_on_barco_catching_anim_end"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
