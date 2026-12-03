@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cxpte66mgx0yd"]
+
+[ext_resource type="Script" uid="uid://b3hkiifqiqgv0" path="res://Scripts/game_over.gd" id="1_mkivq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
+font_size = 254
+
+[sub_resource type="LabelSettings" id="LabelSettings_0eft3"]
+font_size = 95
+
+[sub_resource type="LabelSettings" id="LabelSettings_oaqsx"]
+font_size = 60
+
+[node name="GameOver" type="Node2D" unique_id=1898226011]
+script = ExtResource("1_mkivq")
+
+[node name="GameOverText" type="Label" parent="." unique_id=114387588]
+offset_left = 177.0
+offset_top = 54.0
+offset_right = 1633.0
+offset_bottom = 401.0
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="Concepto" type="Label" parent="." unique_id=188705633]
+offset_left = 407.0
+offset_top = 433.0
+offset_right = 1426.0
+offset_bottom = 696.0
+text = "destruiste demaciado 
+el mar"
+label_settings = SubResource("LabelSettings_0eft3")
+horizontal_alignment = 1
+
+[node name="Concepto2" type="Label" parent="." unique_id=785419201]
+offset_left = 39.0
+offset_top = 848.0
+offset_right = 1871.0
+offset_bottom = 984.0
+text = "preciona cualquier tecla para reintentar"
+label_settings = SubResource("LabelSettings_oaqsx")
+horizontal_alignment = 1

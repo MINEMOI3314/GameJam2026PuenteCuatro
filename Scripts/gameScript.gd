@@ -9,11 +9,13 @@ signal fishCatch
 signal trashCatch
 signal BabyCatch
 signal turtleCatch
-var vel1 = RNG.randi_range(200, 400)
-var vel2 = RNG.randi_range(200, 400)
-var vel3 = RNG.randi_range(200, 400)
-var vel4 = RNG.randi_range(200, 400)
-var vel5 = RNG.randi_range(200, 400)
+var fastest = 550
+var slowest = 200
+var vel1 = RNG.randi_range(slowest, fastest)
+var vel2 = RNG.randi_range(slowest, fastest)
+var vel3 = RNG.randi_range(slowest, fastest)
+var vel4 = RNG.randi_range(slowest, fastest)
+var vel5 = RNG.randi_range(slowest, fastest)
 
 func _ready() -> void:
 	GlobalScript.babyCatch = 0
@@ -30,23 +32,26 @@ func _process(delta: float) -> void:
 	$fish1.position[0] -= delta * vel1
 	if $fish1.position[0] < -200:
 		$fish1.position[0] = 2070
-		vel1 = RNG.randi_range(200, 400)
+		vel1 = RNG.randi_range(slowest, fastest)
 	$fish2.position[0] += delta * vel2
 	if $fish2.position[0] > 2080:
 		$fish2.position[0] = -165
-		vel2 = RNG.randi_range(200, 400)
+		vel2 = RNG.randi_range(slowest, fastest)
 	$fish3.position[0] -= delta * vel3
 	if $fish3.position[0] < -200:
 		$fish3.position[0] = 2070
-		vel3 = RNG.randi_range(200, 400)
+		vel3 = RNG.randi_range(slowest, fastest)
 	$fish4.position[0] += delta * vel4
 	if $fish4.position[0] > 2080:
 		$fish4.position[0] = -165
-		vel4 = RNG.randi_range(200, 400)
+		vel4 = RNG.randi_range(slowest, fastest)
 	$turtule.position[0] += delta * vel5
 	if $turtule.position[0] > 2080:
 		$turtule.position[0] = -165
-		vel5 = RNG.randi_range(200, 400)
+		vel5 = RNG.randi_range(slowest, fastest)
+	if GlobalScript.health <= 0:
+		get_tree().change_scene_to_file("res://Escenas/game_over.tscn")
+	$tiempo.text =str(int($Timer.time_left))
 	
 func _on_fish_1_body_entered(_body: Node2D) -> void:
 	fishCatch.emit()
@@ -93,27 +98,27 @@ func _on_barco_catching_anim_end() -> void:
 	$Baby.visible = true
 	$turtule.visible = true
 	if whatcatch == 1:
-		$fish1.position = Vector2(2028, RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
-		vel1 = RNG.randi_range(200, 400)
+		$fish1.position = Vector2(2028, RNG.randf_range(516, buttonLimitSpawn))
+		vel1 = RNG.randi_range(slowest, fastest)
 		whatcatch = 0
 	elif whatcatch == 2:
-		$fish2.position = Vector2(-130, RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
-		vel2 = RNG.randi_range(200, 400)
+		$fish2.position = Vector2(-130, RNG.randf_range(516, buttonLimitSpawn))
+		vel2 = RNG.randi_range(slowest, fastest)
 		whatcatch = 0
 	elif whatcatch == 3:
-		$fish3.position = Vector2(2028, RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
-		vel3 = RNG.randi_range(200, 400)
+		$fish3.position = Vector2(2028, RNG.randf_range(516, buttonLimitSpawn))
+		vel3 = RNG.randi_range(slowest, fastest)
 		whatcatch = 0
 	elif whatcatch == 4:
-		$fish4.position = Vector2(-130, RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
-		vel4 = RNG.randi_range(200, 400)
+		$fish4.position = Vector2(-130, RNG.randf_range(516, buttonLimitSpawn))
+		vel4 = RNG.randi_range(slowest, fastest)
 		whatcatch = 0
 	elif whatcatch == 5:
-		$Trash1.position = Vector2(RNG.randf_range(leftLimitSpawn, rightLimitSpawn), RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
+		$Trash1.position = Vector2(RNG.randf_range(leftLimitSpawn, rightLimitSpawn), RNG.randf_range(505, buttonLimitSpawn))
 		$Trash1.visible = true
 		whatcatch = 0
 	elif whatcatch == 6:
-		$Trash2.position = Vector2(RNG.randf_range(leftLimitSpawn, rightLimitSpawn), RNG.randf_range(upperLimitSpawn, buttonLimitSpawn))
+		$Trash2.position = Vector2(RNG.randf_range(leftLimitSpawn, rightLimitSpawn), RNG.randf_range(505, buttonLimitSpawn))
 		$Trash2.visible = true
 		whatcatch = 0
 	elif whatcatch == 7:
@@ -122,9 +127,9 @@ func _on_barco_catching_anim_end() -> void:
 		whatcatch = 0
 	elif whatcatch == 8:
 		$turtule.position[0] = -130
-		$turtule.position[1] = RNG.randf_range(400.0, 800.0)
+		$turtule.position[1] = 500
 		$turtule.visible = true
-		vel5 = RNG.randi_range(200, 400)
+		vel5 = RNG.randi_range(slowest, fastest)
 		whatcatch = 0
 
 
