@@ -1,16 +1,17 @@
 [gd_scene format=3 uid="uid://de2vgxy2w7ipg"]
 
-[ext_resource type="Texture2D" uid="uid://btifyc4yxue40" path="res://icon.svg" id="1_rcykg"]
+[ext_resource type="Texture2D" uid="uid://5aencqmre05g" path="res://Assets/Mojarra Adulta.png" id="1_rcykg"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xhdhp"]
-size = Vector2(180, 70)
+[sub_resource type="CircleShape2D" id="CircleShape2D_cjdqc"]
+radius = 48.541218
 
 [node name="FishArea" type="Area2D" unique_id=1412501596]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1113689174]
-modulate = Color(0.2509804, 0.40784314, 0, 1)
-scale = Vector2(1.17, 0.358)
+position = Vector2(4.999999, -12)
+scale = Vector2(0.17999999, 0.16999999)
 texture = ExtResource("1_rcykg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1339866509]
-shape = SubResource("RectangleShape2D_xhdhp")
+position = Vector2(-3.5, 0)
+shape = SubResource("CircleShape2D_cjdqc")

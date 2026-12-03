@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bt37whbpssitv"]
+
+[ext_resource type="Script" uid="uid://b4jedxt0561b2" path="res://Scripts/finish_screen.gd" id="1_dxgfs"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
+font_size = 40
+
+[node name="finishScreen" type="Node2D" unique_id=1107509082]
+script = ExtResource("1_dxgfs")
+
+[node name="Multa" type="Label" parent="." unique_id=1687788108]
+offset_left = 67.0
+offset_top = 133.0
+offset_right = 670.0
+offset_bottom = 204.0
+text = "multa por salud del mar: "
+label_settings = SubResource("LabelSettings_cjdqc")

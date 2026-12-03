@@ -3,14 +3,18 @@
 [ext_resource type="Script" uid="uid://c0ri8o568twqo" path="res://Scripts/gameScript.gd" id="1_0bm41"]
 [ext_resource type="PackedScene" uid="uid://c2oj0klshpd8c" path="res://Escenas/barco.tscn" id="2_3418m"]
 [ext_resource type="Script" uid="uid://mg3u52eky8dm" path="res://Scripts/barco.gd" id="3_5g6uq"]
-[ext_resource type="Texture2D" uid="uid://btifyc4yxue40" path="res://icon.svg" id="4_5g6uq"]
 [ext_resource type="PackedScene" uid="uid://br2w331cbdnlg" path="res://Escenas/turtule.tscn" id="5_l8xc3"]
 [ext_resource type="PackedScene" uid="uid://de2vgxy2w7ipg" path="res://Escenas/fish.tscn" id="5_o5eqp"]
 [ext_resource type="PackedScene" uid="uid://cf72i5hswwhoc" path="res://Escenas/trash.tscn" id="6_ijxpu"]
 [ext_resource type="PackedScene" uid="uid://b80ahsx32ujqc" path="res://Escenas/Baby.tscn" id="7_dllou"]
+[ext_resource type="Texture2D" uid="uid://djgagsrtda6ds" path="res://Assets/Gancho.png" id="8_urgsd"]
+[ext_resource type="Texture2D" uid="uid://dlqjng63qepf7" path="res://Assets/Gancho con Tortuga Carey Adulta.png" id="9_btnvu"]
+[ext_resource type="Texture2D" uid="uid://bx7p3gode6oyl" path="res://Assets/Gancho con Mojarra Adulta.png" id="10_m2vww"]
+[ext_resource type="Texture2D" uid="uid://bbim74m30v8ay" path="res://Assets/Gancho con Lata.png" id="11_5fqxb"]
+[ext_resource type="Texture2D" uid="uid://fx5urhk7oguy" path="res://Assets/Gancho con Mojarra Cría.png" id="12_5fqxb"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oaqsx"]
-radius = 116.27905
+radius = 139.53491
 
 [sub_resource type="LabelSettings" id="LabelSettings_0eft3"]
 font_size = 32
@@ -30,19 +34,21 @@ position = Vector2(2031, 742)
 
 [node name="fish2" parent="." unique_id=1412501596 instance=ExtResource("5_o5eqp")]
 position = Vector2(-128, 505)
+scale = Vector2(-1, 1)
 
 [node name="fish3" parent="." unique_id=1679958471 instance=ExtResource("5_o5eqp")]
 position = Vector2(2028, 589)
 
 [node name="fish4" parent="." unique_id=1734071757 instance=ExtResource("5_o5eqp")]
 position = Vector2(-130, 895)
+scale = Vector2(-1, 1)
 
 [node name="Trash1" parent="." unique_id=553331998 instance=ExtResource("6_ijxpu")]
 position = Vector2(-423.99994, 817.00006)
 scale = Vector2(0.27, 0.27)
 
 [node name="Trash2" parent="." unique_id=631038968 instance=ExtResource("6_ijxpu")]
-position = Vector2(676, 885)
+position = Vector2(-405, 1019.00006)
 scale = Vector2(0.27, 0.27)
 
 [node name="Baby" parent="." unique_id=1459291403 instance=ExtResource("7_dllou")]
@@ -58,7 +64,7 @@ script = ExtResource("3_5g6uq")
 
 [node name="Caña" type="Line2D" parent="Barco" unique_id=1467524612]
 position = Vector2(-283.72095, 102.32556)
-points = PackedVector2Array(-260.4651, -23.255798, -260.465, 925)
+points = PackedVector2Array(-260.4651, -23.255798, -260.4651, 841.86053)
 width = 20.965
 default_color = Color(0.23175257, 0.024646563, 0.045139134, 1)
 
@@ -67,30 +73,33 @@ position = Vector2(-260.46506, 920.93024)
 scale = Vector2(1.0000001, 1.0000001)
 
 [node name="HookSprite" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1129677335]
-texture = ExtResource("4_5g6uq")
+position = Vector2(32.558136, 18.604641)
+scale = Vector2(0.81240267, 0.7627907)
+texture = ExtResource("8_urgsd")
 
 [node name="turtleCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1688678172]
 visible = false
-modulate = Color(0.1584723, 0.15847233, 0.1584723, 1)
-texture = ExtResource("4_5g6uq")
+position = Vector2(34.883892, 18.604607)
+scale = Vector2(0.82790685, 0.7441858)
+texture = ExtResource("9_btnvu")
 
 [node name="FishCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=301618258]
 visible = false
-modulate = Color(0.2509804, 0.40784314, 0, 1)
-position = Vector2(0.00012207031, -4.651245)
-scale = Vector2(6.030401, 1.51368)
-texture = ExtResource("4_5g6uq")
+position = Vector2(32.441135, 17.802269)
+scale = Vector2(0.79395413, 0.74525577)
+texture = ExtResource("10_m2vww")
 
 [node name="trashSprite" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1890198069]
 visible = false
-modulate = Color(0.93089354, 0, 0.12141121, 1)
-scale = Vector2(3.3183596, 2.3632815)
-texture = ExtResource("4_5g6uq")
+position = Vector2(32.558002, 18.604618)
+scale = Vector2(0.82797307, 0.7389687)
+texture = ExtResource("11_5fqxb")
 
 [node name="babyCatch" type="Sprite2D" parent="Barco/Caña/Hook" unique_id=1724093136]
 visible = false
-modulate = Color(0, 0, 0, 1)
-texture = ExtResource("4_5g6uq")
+position = Vector2(27.906994, 20.93034)
+scale = Vector2(0.78139514, 0.7596897)
+texture = ExtResource("12_5fqxb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barco/Caña/Hook" unique_id=993662446]
 shape = SubResource("CircleShape2D_oaqsx")
@@ -103,7 +112,7 @@ autostart = true
 [node name="dinero" type="Label" parent="." unique_id=830854551]
 offset_right = 298.0
 offset_bottom = 31.0
-text = "Dinero: 0/100"
+text = "Dinero: 0/250"
 label_settings = SubResource("LabelSettings_0eft3")
 
 [node name="salud" type="Label" parent="." unique_id=575829968]
