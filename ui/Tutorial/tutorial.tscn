@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://dapanvdlu3pbc"]
+
+[ext_resource type="Script" uid="uid://1e6lkkhrwvo3" path="res://ui/Tutorial/tutorial.gd" id="1_lwo2o"]
+[ext_resource type="Texture2D" uid="uid://dvvw3aahmeoot" path="res://ui/Tutorial/assets/Diapositiva1.PNG" id="2_f0v6u"]
+[ext_resource type="Texture2D" uid="uid://dxdyhoot3rgho" path="res://ui/Tutorial/assets/Diapositiva2.PNG" id="3_1lq6m"]
+[ext_resource type="Texture2D" uid="uid://cprt2pqoky5hi" path="res://ui/Tutorial/assets/Diapositiva3.PNG" id="4_nvfjc"]
+[ext_resource type="Texture2D" uid="uid://bt7i1ye3aw4gn" path="res://ui/Tutorial/assets/Diapositiva4.PNG" id="5_u1kpq"]
+[ext_resource type="Texture2D" uid="uid://bmbo5kymr0uhn" path="res://ui/Tutorial/assets/Diapositiva5.PNG" id="6_8ljmd"]
+[ext_resource type="Texture2D" uid="uid://qjg3xmp165q0" path="res://ui/Tutorial/assets/Diapositiva6.PNG" id="7_280w5"]
+[ext_resource type="Texture2D" uid="uid://c8mnmw0mthqxe" path="res://ui/Tutorial/assets/Diapositiva7.PNG" id="8_xkto3"]
+[ext_resource type="Texture2D" uid="uid://bjhrexyrykf70" path="res://ui/Tutorial/assets/Diapositiva8.PNG" id="9_whphl"]
+[ext_resource type="VideoStream" uid="uid://d188uj74a0pk7" path="res://ui/Tutorial/assets/left and right.ogv" id="10_1lq6m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
+font_size = 65
+font_color = Color(0, 0, 0, 1)
+
+[node name="Tutorial" type="Control" unique_id=544144369]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 332.0
+offset_top = 262.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lwo2o")
+
+[node name="Diapositiva1" type="Sprite2D" parent="." unique_id=468426143]
+position = Vector2(628.00006, 278)
+scale = Vector2(1.5265626, 1.5361111)
+texture = ExtResource("2_f0v6u")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Diapositiva1" unique_id=6368622]
+offset_left = -928.22925
+offset_top = -408.17358
+offset_right = 991.77075
+offset_bottom = 671.8264
+stream = ExtResource("10_1lq6m")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Label" type="Label" parent="Diapositiva1" unique_id=1690305501]
+offset_left = -639.3449
+offset_top = 30.596746
+offset_right = 674.6551
+offset_bottom = 259.09586
+text = "Mueve tu barco de izquierda a derecha
+con las flechas"
+label_settings = SubResource("LabelSettings_cjdqc")
+horizontal_alignment = 1
+
+[node name="Diapositiva2" type="Sprite2D" parent="." unique_id=278135607]
+visible = false
+position = Vector2(628.00006, 278.00003)
+scale = Vector2(1.5265626, 1.5222222)
+texture = ExtResource("3_1lq6m")
+
+[node name="Diapositiva3" type="Sprite2D" parent="." unique_id=1158713493]
+visible = false
+position = Vector2(627.0001, 277.49997)
+scale = Vector2(1.5125, 1.526389)
+texture = ExtResource("4_nvfjc")
+
+[node name="Diapositiva4" type="Sprite2D" parent="." unique_id=1138566692]
+visible = false
+position = Vector2(629.49994, 271.99997)
+scale = Vector2(1.5242187, 1.525)
+texture = ExtResource("5_u1kpq")
+
+[node name="Diapositiva5" type="Sprite2D" parent="." unique_id=1908663692]
+visible = false
+position = Vector2(625, 273.50003)
+scale = Vector2(1.5140624, 1.526389)
+texture = ExtResource("6_8ljmd")
+
+[node name="Diapositiva6" type="Sprite2D" parent="." unique_id=1534867942]
+visible = false
+position = Vector2(627.5, 273.5)
+scale = Vector2(1.5289062, 1.5319444)
+texture = ExtResource("7_280w5")
+
+[node name="Diapositiva7" type="Sprite2D" parent="." unique_id=1612123512]
+visible = false
+position = Vector2(626.5, 275)
+scale = Vector2(1.5257813, 1.5555556)
+texture = ExtResource("8_xkto3")
+
+[node name="Diapositiva8" type="Sprite2D" parent="." unique_id=1057166495]
+visible = false
+position = Vector2(621.5, 263)
+scale = Vector2(1.5289062, 1.5611111)
+texture = ExtResource("9_whphl")

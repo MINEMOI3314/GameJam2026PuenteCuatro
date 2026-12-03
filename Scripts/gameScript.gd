@@ -29,6 +29,8 @@ func _ready() -> void:
 	$Baby.position = Vector2(RNG.randf_range(310, 1600), 1014.0)
 	
 func _process(delta: float) -> void:
+	
+			
 	$fish1.position[0] -= delta * vel1
 	if $fish1.position[0] < -200:
 		$fish1.position[0] = 2070

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://hw8wjh24v5k4"]
+
+[ext_resource type="Script" uid="uid://dffrfi74trefm" path="res://ui/intro/intro.gd" id="1_0ub06"]
+[ext_resource type="Texture2D" uid="uid://b8uwhxo4j1jy" path="res://ui/intro/assets/logo_unacar.png" id="2_hnl6g"]
+[ext_resource type="Texture2D" uid="uid://dxi5xsb1gvx7g" path="res://ui/intro/assets/logo_gamejam.png" id="3_70l5b"]
+[ext_resource type="Texture2D" uid="uid://cyx8onlp81lgv" path="res://ui/intro/assets/Puente_cuatro.png" id="4_hnl6g"]
+
+[node name="Intro" type="Control" unique_id=818597547]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0ub06")
+logos = Array[Texture2D]([ExtResource("2_hnl6g"), ExtResource("3_70l5b"), ExtResource("4_hnl6g")])

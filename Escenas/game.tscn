@@ -20,6 +20,7 @@
 [ext_resource type="AudioStream" uid="uid://hl04ilc2550n" path="res://Assets/Sounds/BabyOrTurtleCatchSound.wav" id="18_n27f1"]
 [ext_resource type="AudioStream" uid="uid://d3jenc3nl75mq" path="res://Assets/Sounds/FishCatchSound.wav" id="19_2q1mp"]
 [ext_resource type="AudioStream" uid="uid://ci5skkk00gdfm" path="res://Assets/Sounds/TrashCatchSound.wav" id="20_71im8"]
+[ext_resource type="PackedScene" uid="uid://cdkajg7joj62g" path="res://Escenas/pause.tscn" id="21_2q1mp"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oaqsx"]
 radius = 139.53491
@@ -74,7 +75,7 @@ position = Vector2(-130, 895)
 scale = Vector2(-1, 1)
 
 [node name="Trash1" parent="." unique_id=553331998 instance=ExtResource("6_ijxpu")]
-position = Vector2(821, 505)
+position = Vector2(-172, 395)
 scale = Vector2(0.27, 0.27)
 
 [node name="Trash2" parent="." unique_id=631038968 instance=ExtResource("6_ijxpu")]
@@ -152,7 +153,7 @@ offset_left = 844.0
 offset_top = 13.0
 offset_right = 939.0
 offset_bottom = 82.0
-text = "200"
+text = "0"
 label_settings = SubResource("LabelSettings_cjdqc")
 
 [node name="tiempo" type="Label" parent="." unique_id=517675384]
@@ -173,6 +174,11 @@ stream = ExtResource("19_2q1mp")
 
 [node name="TrashCatchSound" type="AudioStreamPlayer" parent="." unique_id=371614423]
 stream = ExtResource("20_71im8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2070752990]
+visible = false
+
+[node name="Pause" parent="CanvasLayer" unique_id=1640771416 instance=ExtResource("21_2q1mp")]
 
 [connection signal="BabyCatch" from="." to="Barco" method="_on_game_baby_catch"]
 [connection signal="fishCatch" from="." to="Barco" method="_on_game_fish_catch"]

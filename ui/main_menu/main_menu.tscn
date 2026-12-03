@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bb8hubka2volm"]
+
+[ext_resource type="Script" uid="uid://bsfa6qbusd0ck" path="res://ui/main_menu/main_menu.gd" id="1_uhj5c"]
+[ext_resource type="AudioStream" uid="uid://d365cp1bvisyo" path="res://ui/main_menu/assets/musica_menu.mp3" id="2_mu8pm"]
+[ext_resource type="Texture2D" uid="uid://b6466p0ea88rw" path="res://ui/main_menu/assets/Fondo Menu (con texto).png" id="2_omy8q"]
+
+[node name="MainMenu" type="Control" unique_id=1816670067]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uhj5c")
+escena_juego = "uid://dw576vdbbdumi"
+
+[node name="FondoMenu(conTexto)" type="Sprite2D" parent="." unique_id=1473336741]
+position = Vector2(952.5, 537.5)
+scale = Vector2(0.9853535, 1.0813725)
+texture = ExtResource("2_omy8q")
+
+[node name="Botones" type="VBoxContainer" parent="." unique_id=1001184778]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.046875
+anchor_top = 0.11481482
+anchor_right = 0.39270833
+anchor_bottom = 0.8601852
+theme_override_constants/separation = 50
+metadata/_edit_use_anchors_ = true
+
+[node name="BtnJugar" type="Button" parent="Botones" unique_id=1360715814]
+custom_minimum_size = Vector2(664, 121)
+layout_mode = 2
+theme_override_font_sizes/font_size = 68
+text = "Jugar"
+
+[node name="BtnJugar2" type="Button" parent="Botones" unique_id=38028452]
+custom_minimum_size = Vector2(664, 121)
+layout_mode = 2
+theme_override_font_sizes/font_size = 68
+text = "¿Como Jugar?"
+
+[node name="BtnAjustes" type="Button" parent="Botones" unique_id=125995271]
+custom_minimum_size = Vector2(664, 121)
+layout_mode = 2
+theme_override_font_sizes/font_size = 68
+text = "Ajustes"
+
+[node name="BtnCreditos" type="Button" parent="Botones" unique_id=1753198163]
+custom_minimum_size = Vector2(664, 121)
+layout_mode = 2
+theme_override_font_sizes/font_size = 68
+text = "Creditos"
+
+[node name="BtnSalir" type="Button" parent="Botones" unique_id=7824130]
+custom_minimum_size = Vector2(664, 121)
+layout_mode = 2
+theme_override_font_sizes/font_size = 68
+text = "Salir"
+
+[node name="MusicaFondo" type="AudioStreamPlayer" parent="." unique_id=1582614569]
+stream = ExtResource("2_mu8pm")
+autoplay = true
+
+[connection signal="pressed" from="Botones/BtnJugar2" to="." method="_on_btn_jugar_2_pressed"]

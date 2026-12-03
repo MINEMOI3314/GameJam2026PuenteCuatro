@@ -7,7 +7,9 @@
 
 [sub_resource type="LabelSettings" id="LabelSettings_cjdqc"]
 font_size = 58
-font_color = Color(0, 0, 0, 1)
+font_color = Color(0.29333335, 0.5063266, 1, 1)
+outline_size = 7
+outline_color = Color(0, 0, 1, 1)
 
 [node name="finishScreen" type="Node2D" unique_id=1107509082]
 script = ExtResource("1_dxgfs")

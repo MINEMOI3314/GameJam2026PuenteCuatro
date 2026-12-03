@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bdhvn21rjk72g"]
+
+[ext_resource type="Script" uid="uid://67avvpi2fq67" path="res://ui/credits/credits.gd" id="1_2n5wy"]
+[ext_resource type="Texture2D" uid="uid://btow5ihkpmr3k" path="res://ui/credits/assets/creditos.png" id="1_ydyd3"]
+
+[node name="Credits" type="Control" unique_id=1285622460]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2n5wy")
+
+[node name="Imagen" type="TextureRect" parent="." unique_id=243353025]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0010416667
+anchor_top = 0.0027777783
+anchor_right = 1.0010417
+anchor_bottom = 1.0027779
+offset_bottom = -0.00012207031
+texture = ExtResource("1_ydyd3")
+metadata/_edit_use_anchors_ = true
+
+[node name="BtnSalir" type="Button" parent="." unique_id=294242465]
+layout_mode = 0
+anchor_left = 0.40989584
+anchor_top = 0.8
+anchor_right = 0.5755208
+anchor_bottom = 0.8898148
+metadata/_edit_use_anchors_ = true
